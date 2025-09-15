@@ -1,0 +1,10 @@
+{
+  "framework": "vite",
+  "redirects": [
+    {
+      "source": "www.kariandusihotsprings.org",
+      "destination": "https://kariandusihotsprings.org",
+      "permanent": true
+    }
+  ]
+}
